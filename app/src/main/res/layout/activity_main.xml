@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="?attr/android:colorBackground"
+    android:layout_gravity="center"
+    android:orientation="vertical">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingLeft="48px"
+        android:paddingTop="48px"
+        android:paddingBottom="48px"
+        android:text="Настройки профиля"
+        android:textSize="24sp"
+        android:textStyle="bold"/>
+
+    <com.google.android.material.card.MaterialCardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="48px"
+        android:layout_marginRight="48px"
+        android:layout_marginBottom="48px"
+        style="?attr/materialCardViewElevatedStyle"
+        app:strokeWidth="2px"
+        app:strokeColor="?attr/colorOutline">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Личные данные"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:paddingLeft="48px"
+                android:paddingTop="48px"
+                android:paddingBottom="48px"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Информация используется для персонализации вашего опыта"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:textColor="?attr/colorOutline"
+                android:paddingLeft="48px"
+                android:paddingRight="48px" />
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/filledTextField"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:boxStrokeColor="?attr/colorOutline"
+                android:layout_margin="48px">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Имя пользователя"
+                    android:textColor="?attr/colorOutline"
+                    android:textSize="16sp"/>
+
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <GridLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:columnCount="2"
+                android:rowCount="1"
+                android:layout_marginLeft="48px"
+                android:layout_marginRight="48px"
+                android:layout_marginBottom="48px">
+
+                <TextView
+                    android:id="@+id/nameText"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Получать уведомления"
+                    android:textColor="?attr/colorOutline"
+                    android:textSize="16sp"
+                    android:layout_column="1"
+                    android:layout_row="0"
+                    android:layout_columnWeight="1"
+                    android:layout_gravity="start|center_vertical"/>
+
+                <com.google.android.material.materialswitch.MaterialSwitch
+                    android:id="@+id/mySwitch"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_column="1"
+                    android:layout_row="0"
+                    android:layout_gravity="end|center_vertical"/>
+            </GridLayout>
+
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+    <com.google.android.material.button.MaterialButton
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+
+        android:layout_marginLeft="48px"
+        android:layout_marginRight="48px"
+        android:backgroundTint="?attr/colorPrimary"
+        android:text="Имя пользователя"
+        android:textColor="?attr/colorOnPrimary"
+        android:textSize="16sp"
+        android:layout_marginBottom="10px"/>
+
+    <com.google.android.material.button.MaterialButton
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+
+        android:layout_marginLeft="48px"
+        android:layout_marginRight="48px"
+        android:backgroundTint="?attr/colorSecondary"
+        android:text="Отмена"
+        android:textColor="?attr/colorOnSecondary"
+        android:textSize="16sp"
+        android:layout_marginBottom="40px"/>
+
+    <com.google.android.material.button.MaterialButton
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+
+        android:layout_marginLeft="48px"
+        android:layout_marginRight="48px"
+        android:backgroundTint="?attr/colorTertiary"
+        android:text="Поделиться профилем"
+        android:textColor="?attr/colorOnTertiary"
+        android:textSize="16sp"
+        android:layout_marginBottom="10px"/>
+
+    <com.google.android.material.button.MaterialButton
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+
+        android:layout_marginLeft="48px"
+        android:layout_marginRight="48px"
+        android:backgroundTint="?attr/colorError"
+        android:text="Удалить аккаунт"
+        android:textColor="?attr/colorOnError"
+        android:textSize="16sp"/>
+</LinearLayout>
